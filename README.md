@@ -24,3 +24,10 @@ Tools: VS Code, Git, GitHub, Figma
 📝 Contact Form Integration – With Google Sheets and Firebase for real-time data handling
 
 📫 Get in Touch Let's connect and build something awesome together! 📧 naimulislamomit2022@gmail.com 🔗 LinkedIn | Portfolio Website
+
+
+## Author
+
+**Naimul Islam Omit**, Full Stack Developer
+
+[Portfolio](https://naimulislamomit.com) | [LinkedIn](https://www.linkedin.com/in/md-naimul-islam-omit-b521011a1/) | [Email](mailto:naimulislamomit548@gmail.com)
